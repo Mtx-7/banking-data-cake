@@ -1,0 +1,18 @@
+name: 'banking_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'banking_dbt'
+
+model-paths: ['models']
+test-paths: ['tests']
+macro-paths: ['macros']
+
+models:
+  banking_dbt:
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold

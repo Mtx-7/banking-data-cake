@@ -1,0 +1,1 @@
+{"_invocation_id": "3d22d176-7ba5-46e2-a141-e446c0d2c27b", "linked": {"0": {"name": "model.banking_dbt.stg_transactions", "type": "model"}, "1": {"name": "model.banking_dbt.customer_risk", "type": "model"}, "2": {"name": "model.banking_dbt.daily_summary", "type": "model"}}}

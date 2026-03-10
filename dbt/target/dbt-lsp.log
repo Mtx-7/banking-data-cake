@@ -1,0 +1,643 @@
+==================== 2026-03-09T13:17:28.485020Z | 8392f5fa-4d8b-4a9b-bcac-bae7f2aff853 ====================
+13:17:28.485098 [info ]: Starting dbt LSP server
+13:17:28.485138 [info ]: Connecting to LSP client on port 8000
+13:17:28.487586 [info ]: Successfully connected to LSP client
+13:17:28.487601 [info ]: Creating LSP service...
+13:17:28.549149 [info ]: Creating LSP server...
+13:17:28.549174 [info ]: Starting LSP server...
+13:17:28.583633 [info ]: Started loading project
+13:17:28.590252 [info ]: Loading profiles.yml
+13:17:28.630843 [debug]:    Started loading packages
+13:17:28.651123 [debug]:     Loaded [  0.02s] packages
+13:17:28.659668 [info ]: Finished loading project [  0.08s]
+13:17:28.660078 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:17:28.664601 [info ]: Started parsing
+13:17:28.746803 [debug]: Finished parsing models\gold\daily_summary.sql [  0.01s]
+13:17:28.761732 [debug]: Finished parsing models\silver\stg_transactions.sql [  0.01s]
+13:17:28.767665 [info ]: Finished parsing [  0.10s]
+13:17:28.769946 [info ]: Cached model count updated: 2 models (estimate)
+13:17:28.769963 [info ]: Cached model count updated: 2 models (accurate)
+13:17:28.771797 [info ]: Started scheduling
+13:17:28.774803 [info ]: Finished scheduling [  0.00s]
+13:17:28.775289 [info ]: Started scheduling
+13:17:28.775318 [info ]: Finished scheduling [  0.00s]
+13:17:28.780465 [info ]: Started deferring state
+13:17:28.780652 [info ]: Finished deferring state [  0.00s]
+13:17:28.915813 [info ]: Started building task graph
+13:17:28.920304 [info ]: Finished building task graph [  0.00s]
+13:17:28.926326 [info ]: Started rendering (1 nodes)
+13:17:28.926846 [info ]: Started model silver.stg_transactions
+13:17:28.927553 [debug]: Started rendering model silver.stg_transactions
+13:17:28.938095 [debug]: Compiled SQL for node model.banking_dbt.stg_transactions at target\.lsp\compiled\models\silver\stg_transactions.sql
+13:17:28.939345 [debug]: Finished rendering [  0.01s] model silver.stg_transactions [success]
+13:17:28.939485 [info ]: Finished rendering [  0.01s] (1 nodes, 0 skipped, 0 errors)
+13:17:28.939717 [info ]: Started analyzing (1 nodes)
+13:17:28.939728 [debug]: Started analyzing model silver.stg_transactions
+13:17:28.940848 [info ]:  Succeeded [  0.01s] model silver.stg_transactions (table)
+13:17:28.940875 [debug]: Finished analyzing [  0.00s] model silver.stg_transactions [success]
+13:17:28.940881 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:17:28.949086 [info ]: Cached model count updated: 2 models (accurate)
+13:17:29.328466 [info ]: Loading profiles.yml
+13:17:49.965363 [info ]: Started loading project
+13:17:49.966110 [info ]: Loading profiles.yml
+13:17:49.969844 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:17:49.969872 [info ]: Finished loading project [  0.00s]
+13:17:49.970566 [info ]: Started parsing
+13:17:49.990190 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+13:17:49.990421 [info ]: Finished parsing [  0.02s]
+13:17:49.991850 [info ]: Cached model count updated: 2 models (estimate)
+13:17:49.991866 [info ]: Cached model count updated: 2 models (accurate)
+13:17:49.991891 [info ]: Started scheduling
+13:17:49.991939 [info ]: Finished scheduling [  0.00s]
+13:17:49.991953 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+13:17:49.992280 [info ]: Started deferring state
+13:17:49.992297 [info ]: Finished deferring state [  0.00s]
+13:17:50.071747 [info ]: Started building task graph
+13:17:50.071814 [info ]: Finished building task graph [  0.00s]
+13:17:50.071925 [info ]: Started rendering (1 nodes)
+13:17:50.071941 [info ]: Started model gold.daily_summary
+13:17:50.071953 [debug]: Started rendering model gold.daily_summary
+13:17:50.074784 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+13:17:50.074886 [info ]: Started analyzing (1 nodes)
+13:17:50.074880 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+13:17:50.074901 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:17:50.074903 [debug]: Started analyzing model gold.daily_summary
+13:17:50.074968 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+13:17:50.074999 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+13:17:50.075012 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:17:50.079260 [info ]: Cached model count updated: 2 models (accurate)
+13:17:50.482145 [info ]: Started loading project
+13:17:50.482926 [info ]: Loading profiles.yml
+13:17:50.486407 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:17:50.486436 [info ]: Finished loading project [  0.00s]
+13:17:50.487050 [info ]: Started parsing
+13:17:50.500677 [info ]: Finished parsing [  0.01s]
+13:17:50.501590 [info ]: Cached model count updated: 2 models (estimate)
+13:17:50.501605 [info ]: Cached model count updated: 2 models (accurate)
+13:17:50.501624 [info ]: Started scheduling
+13:17:50.501651 [info ]: Finished scheduling [  0.00s]
+13:17:50.501662 [debug]: Incremental compilation - 0 nodes selected: {}
+13:17:50.501674 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:17:50.501680 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:17:50.501906 [info ]: Started deferring state
+13:17:50.501918 [info ]: Finished deferring state [  0.00s]
+13:17:50.579716 [info ]: Started building task graph
+13:17:50.579770 [info ]: Finished building task graph [  0.00s]
+13:17:50.583497 [info ]: Cached model count updated: 2 models (accurate)
+13:30:22.118409 [info ]: Started loading project
+13:30:22.119206 [info ]: Loading profiles.yml
+13:30:22.122637 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:30:22.122662 [info ]: Finished loading project [  0.00s]
+13:30:22.123303 [info ]: Started parsing
+13:30:22.143210 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+13:30:22.143296 [info ]: Finished parsing [  0.02s]
+13:30:22.144254 [info ]: Cached model count updated: 2 models (estimate)
+13:30:22.144267 [info ]: Cached model count updated: 2 models (accurate)
+13:30:22.144291 [info ]: Started scheduling
+13:30:22.144343 [info ]: Finished scheduling [  0.00s]
+13:30:22.144353 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+13:30:22.144604 [info ]: Started deferring state
+13:30:22.144618 [info ]: Finished deferring state [  0.00s]
+13:30:22.233836 [info ]: Started building task graph
+13:30:22.233924 [info ]: Finished building task graph [  0.00s]
+13:30:22.234064 [info ]: Started rendering (1 nodes)
+13:30:22.234088 [info ]: Started model gold.daily_summary
+13:30:22.234101 [debug]: Started rendering model gold.daily_summary
+13:30:22.236021 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+13:30:22.236079 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+13:30:22.236091 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:30:22.236105 [info ]: Started analyzing (1 nodes)
+13:30:22.236113 [debug]: Started analyzing model gold.daily_summary
+13:30:22.236155 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+13:30:22.236169 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+13:30:22.236173 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:30:22.240763 [info ]: Cached model count updated: 2 models (accurate)
+13:30:22.634654 [info ]: Started loading project
+13:30:22.635388 [info ]: Loading profiles.yml
+13:30:22.639216 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:30:22.639238 [info ]: Finished loading project [  0.00s]
+13:30:22.639996 [info ]: Started parsing
+13:30:22.658398 [info ]: Finished parsing [  0.02s]
+13:30:22.659814 [info ]: Cached model count updated: 2 models (estimate)
+13:30:22.659836 [info ]: Cached model count updated: 2 models (accurate)
+13:30:22.659865 [info ]: Started scheduling
+13:30:22.659906 [info ]: Finished scheduling [  0.00s]
+13:30:22.659924 [debug]: Incremental compilation - 0 nodes selected: {}
+13:30:22.659942 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:30:22.659953 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:30:22.660314 [info ]: Started deferring state
+13:30:22.660333 [info ]: Finished deferring state [  0.00s]
+13:30:22.760639 [info ]: Started building task graph
+13:30:22.760687 [info ]: Finished building task graph [  0.00s]
+13:30:22.764386 [info ]: Cached model count updated: 2 models (accurate)
+13:30:44.131980 [info ]: Started loading project
+13:30:44.132753 [info ]: Loading profiles.yml
+13:30:44.136573 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:30:44.136600 [info ]: Finished loading project [  0.00s]
+13:30:44.137360 [info ]: Started parsing
+13:30:44.156802 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+13:30:44.157049 [info ]: Finished parsing [  0.02s]
+13:30:44.158161 [info ]: Cached model count updated: 2 models (estimate)
+13:30:44.158177 [info ]: Cached model count updated: 2 models (accurate)
+13:30:44.158201 [info ]: Started scheduling
+13:30:44.158245 [info ]: Finished scheduling [  0.00s]
+13:30:44.158258 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+13:30:44.158529 [info ]: Started deferring state
+13:30:44.158544 [info ]: Finished deferring state [  0.00s]
+13:30:44.250841 [info ]: Started building task graph
+13:30:44.250904 [info ]: Finished building task graph [  0.00s]
+13:30:44.251025 [info ]: Started rendering (1 nodes)
+13:30:44.251044 [info ]: Started model gold.daily_summary
+13:30:44.251058 [debug]: Started rendering model gold.daily_summary
+13:30:44.252633 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+13:30:44.252682 [info ]: Started analyzing (1 nodes)
+13:30:44.252684 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+13:30:44.252691 [debug]: Started analyzing model gold.daily_summary
+13:30:44.252697 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:30:44.252728 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+13:30:44.252743 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+13:30:44.252748 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:30:44.256583 [info ]: Cached model count updated: 2 models (accurate)
+13:30:44.649170 [info ]: Started loading project
+13:30:44.649879 [info ]: Loading profiles.yml
+13:30:44.653076 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:30:44.653106 [info ]: Finished loading project [  0.00s]
+13:30:44.653668 [info ]: Started parsing
+13:30:44.669899 [info ]: Finished parsing [  0.02s]
+13:30:44.670845 [info ]: Cached model count updated: 2 models (estimate)
+13:30:44.670860 [info ]: Cached model count updated: 2 models (accurate)
+13:30:44.670878 [info ]: Started scheduling
+13:30:44.670905 [info ]: Finished scheduling [  0.00s]
+13:30:44.670915 [debug]: Incremental compilation - 0 nodes selected: {}
+13:30:44.670925 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:30:44.670931 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:30:44.671160 [info ]: Started deferring state
+13:30:44.671171 [info ]: Finished deferring state [  0.00s]
+13:30:44.773036 [info ]: Started building task graph
+13:30:44.773085 [info ]: Finished building task graph [  0.00s]
+13:30:44.777713 [info ]: Cached model count updated: 2 models (accurate)
+13:30:55.646700 [info ]: Started loading project
+13:30:55.647426 [info ]: Loading profiles.yml
+13:30:55.651034 [info ]: Started loading project
+13:30:55.651571 [info ]: Loading profiles.yml
+13:30:55.651592 [info ]: Finished loading project [  0.00s]
+13:30:55.654266 [debug]:    Started loading packages
+13:30:55.656443 [debug]:     Loaded [  0.00s] packages
+13:30:55.656783 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:30:55.656895 [info ]: Finished loading project [  0.01s]
+13:30:55.656922 [info ]: Started parsing
+13:30:55.677165 [debug]: Finished parsing models\gold\customer_risk.sql [  0.00s]
+13:30:55.677474 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+13:30:55.678899 [debug]: Finished parsing models\silver\stg_transactions.sql [  0.00s]
+13:30:55.679094 [info ]: Finished parsing [  0.02s]
+13:30:55.679570 [info ]: Cached model count updated: 3 models (estimate)
+13:30:55.679583 [info ]: Cached model count updated: 3 models (accurate)
+13:30:55.679601 [info ]: Started scheduling
+13:30:55.679643 [info ]: Finished scheduling [  0.00s]
+13:30:55.679657 [info ]: Started scheduling
+13:30:55.679669 [info ]: Finished scheduling [  0.00s]
+13:30:55.680027 [info ]: Started deferring state
+13:30:55.680038 [info ]: Finished deferring state [  0.00s]
+13:30:55.755859 [info ]: Started building task graph
+13:30:55.755925 [info ]: Finished building task graph [  0.00s]
+13:30:55.756029 [info ]: Started rendering (2 nodes)
+13:30:55.756045 [info ]: Started model silver.stg_transactions
+13:30:55.756054 [debug]: Started rendering model silver.stg_transactions
+13:30:55.756071 [info ]: Started model gold.daily_summary
+13:30:55.756075 [debug]: Started rendering model gold.daily_summary
+13:30:55.758394 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+13:30:55.758456 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+13:30:55.758481 [info ]: Started analyzing (2 nodes)
+13:30:55.758482 [debug]: Compiled SQL for node model.banking_dbt.stg_transactions at target\.lsp\compiled\models\silver\stg_transactions.sql
+13:30:55.758492 [debug]: Started analyzing model gold.daily_summary
+13:30:55.758508 [debug]: Started analyzing model silver.stg_transactions
+13:30:55.758512 [debug]: Finished rendering [  0.00s] model silver.stg_transactions [success]
+13:30:55.758526 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+13:30:55.758549 [info ]:  Succeeded [  0.00s] model silver.stg_transactions (table)
+13:30:55.758565 [debug]: Finished analyzing [  0.00s] model silver.stg_transactions [success]
+13:30:55.758576 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+13:30:55.758587 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+13:30:55.758591 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+13:30:55.762155 [info ]: Cached model count updated: 3 models (accurate)
+13:41:51.088474 [info ]: Started loading project
+13:41:51.089225 [info ]: Loading profiles.yml
+13:41:51.092956 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:41:51.093160 [info ]: Finished loading project [  0.00s]
+13:41:51.093655 [info ]: Started parsing
+13:41:51.113266 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+13:41:51.113300 [info ]: Finished parsing [  0.02s]
+13:41:51.114233 [info ]: Cached model count updated: 3 models (estimate)
+13:41:51.114247 [info ]: Cached model count updated: 3 models (accurate)
+13:41:51.114271 [info ]: Started scheduling
+13:41:51.114328 [info ]: Finished scheduling [  0.00s]
+13:41:51.114341 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+13:41:51.114581 [info ]: Started deferring state
+13:41:51.114593 [info ]: Finished deferring state [  0.00s]
+13:41:51.206750 [info ]: Started building task graph
+13:41:51.206844 [info ]: Finished building task graph [  0.00s]
+13:41:51.207041 [info ]: Started rendering (1 nodes)
+13:41:51.207074 [info ]: Started model gold.daily_summary
+13:41:51.207093 [debug]: Started rendering model gold.daily_summary
+13:41:51.209011 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+13:41:51.209152 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+13:41:51.209182 [info ]: Started analyzing (1 nodes)
+13:41:51.209187 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:41:51.209221 [debug]: Started analyzing model gold.daily_summary
+13:41:51.209299 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+13:41:51.209316 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+13:41:51.209321 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:41:51.213104 [info ]: Cached model count updated: 3 models (accurate)
+13:41:51.618305 [info ]: Started loading project
+13:41:51.618929 [info ]: Loading profiles.yml
+13:41:51.621942 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:41:51.621968 [info ]: Finished loading project [  0.00s]
+13:41:51.622543 [info ]: Started parsing
+13:41:51.639382 [info ]: Finished parsing [  0.02s]
+13:41:51.640550 [info ]: Cached model count updated: 3 models (estimate)
+13:41:51.640569 [info ]: Cached model count updated: 3 models (accurate)
+13:41:51.640592 [info ]: Started scheduling
+13:41:51.640623 [info ]: Finished scheduling [  0.00s]
+13:41:51.640636 [debug]: Incremental compilation - 0 nodes selected: {}
+13:41:51.640651 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:41:51.640659 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:41:51.640950 [info ]: Started deferring state
+13:41:51.640965 [info ]: Finished deferring state [  0.00s]
+13:41:51.730784 [info ]: Started building task graph
+13:41:51.730832 [info ]: Finished building task graph [  0.00s]
+13:41:51.734634 [info ]: Cached model count updated: 3 models (accurate)
+13:45:00.806843 [info ]: Started loading project
+13:45:00.807666 [info ]: Loading profiles.yml
+13:45:00.814426 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:45:00.814479 [info ]: Finished loading project [  0.01s]
+13:45:00.815758 [info ]: Started parsing
+13:45:00.843366 [debug]: Finished parsing models\gold\customer_risk.sql [  0.00s]
+13:45:00.843633 [info ]: Finished parsing [  0.03s]
+13:45:00.844642 [info ]: Cached model count updated: 3 models (estimate)
+13:45:00.844657 [info ]: Cached model count updated: 3 models (accurate)
+13:45:00.844679 [info ]: Started scheduling
+13:45:00.844727 [info ]: Finished scheduling [  0.00s]
+13:45:00.844739 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.customer_risk"}
+13:45:00.844981 [info ]: Started deferring state
+13:45:00.844993 [info ]: Finished deferring state [  0.00s]
+13:45:00.940100 [info ]: Started building task graph
+13:45:00.940211 [info ]: Finished building task graph [  0.00s]
+13:45:00.940360 [info ]: Started rendering (1 nodes)
+13:45:00.940386 [info ]: Started model gold.customer_risk
+13:45:00.940403 [debug]: Started rendering model gold.customer_risk
+13:45:00.943193 [debug]: Compiled SQL for node model.banking_dbt.customer_risk at target\.lsp\compiled\models\gold\customer_risk.sql
+13:45:00.943252 [debug]: Finished rendering [  0.00s] model gold.customer_risk [success]
+13:45:00.943265 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:45:00.943280 [info ]: Started analyzing (1 nodes)
+13:45:00.943288 [debug]: Started analyzing model gold.customer_risk
+13:45:00.943337 [info ]:  Succeeded [  0.00s] model gold.customer_risk (table)
+13:45:00.943354 [debug]: Finished analyzing [  0.00s] model gold.customer_risk [success]
+13:45:00.943358 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:45:00.947102 [info ]: Cached model count updated: 3 models (accurate)
+13:45:01.348668 [info ]: Started loading project
+13:45:01.349697 [info ]: Loading profiles.yml
+13:45:01.353231 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+13:45:01.353260 [info ]: Finished loading project [  0.00s]
+13:45:01.353827 [info ]: Started parsing
+13:45:01.369990 [info ]: Finished parsing [  0.02s]
+13:45:01.371099 [info ]: Cached model count updated: 3 models (estimate)
+13:45:01.371115 [info ]: Cached model count updated: 3 models (accurate)
+13:45:01.371135 [info ]: Started scheduling
+13:45:01.371164 [info ]: Finished scheduling [  0.00s]
+13:45:01.371176 [debug]: Incremental compilation - 0 nodes selected: {}
+13:45:01.371190 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:45:01.371198 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:45:01.371467 [info ]: Started deferring state
+13:45:01.371481 [info ]: Finished deferring state [  0.00s]
+13:45:01.469805 [info ]: Started building task graph
+13:45:01.469853 [info ]: Finished building task graph [  0.00s]
+13:45:01.474024 [info ]: Cached model count updated: 3 models (accurate)
+14:11:10.837872 [info ]: Started loading project
+14:11:10.838684 [info ]: Loading profiles.yml
+14:11:10.842737 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:11:10.842787 [info ]: Finished loading project [  0.00s]
+14:11:10.843470 [info ]: Started parsing
+14:11:10.867796 [debug]: Finished parsing models\gold\customer_risk.sql [  0.00s]
+14:11:10.868058 [info ]: Finished parsing [  0.02s]
+14:11:10.869106 [info ]: Cached model count updated: 3 models (estimate)
+14:11:10.869120 [info ]: Cached model count updated: 3 models (accurate)
+14:11:10.869149 [info ]: Started scheduling
+14:11:10.869210 [info ]: Finished scheduling [  0.00s]
+14:11:10.869224 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.customer_risk"}
+14:11:10.869520 [info ]: Started deferring state
+14:11:10.869533 [info ]: Finished deferring state [  0.00s]
+14:11:10.978885 [info ]: Started building task graph
+14:11:10.978984 [info ]: Finished building task graph [  0.00s]
+14:11:10.979133 [info ]: Started rendering (1 nodes)
+14:11:10.979157 [info ]: Started model gold.customer_risk
+14:11:10.979173 [debug]: Started rendering model gold.customer_risk
+14:11:10.981940 [debug]: Compiled SQL for node model.banking_dbt.customer_risk at target\.lsp\compiled\models\gold\customer_risk.sql
+14:11:10.982012 [debug]: Finished rendering [  0.00s] model gold.customer_risk [success]
+14:11:10.982027 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:11:10.982043 [info ]: Started analyzing (1 nodes)
+14:11:10.982052 [debug]: Started analyzing model gold.customer_risk
+14:11:10.982104 [info ]:  Succeeded [  0.00s] model gold.customer_risk (table)
+14:11:10.982123 [debug]: Finished analyzing [  0.00s] model gold.customer_risk [success]
+14:11:10.982128 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:11:10.986596 [info ]: Cached model count updated: 3 models (accurate)
+14:11:11.392796 [info ]: Started loading project
+14:11:11.394026 [info ]: Loading profiles.yml
+14:11:11.399121 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:11:11.399161 [info ]: Finished loading project [  0.01s]
+14:11:11.399958 [info ]: Started parsing
+14:11:11.421116 [info ]: Finished parsing [  0.02s]
+14:11:11.422173 [info ]: Cached model count updated: 3 models (estimate)
+14:11:11.422191 [info ]: Cached model count updated: 3 models (accurate)
+14:11:11.422217 [info ]: Started scheduling
+14:11:11.422253 [info ]: Finished scheduling [  0.00s]
+14:11:11.422266 [debug]: Incremental compilation - 0 nodes selected: {}
+14:11:11.422283 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+14:11:11.422292 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+14:11:11.422566 [info ]: Started deferring state
+14:11:11.422584 [info ]: Finished deferring state [  0.00s]
+14:11:11.520533 [info ]: Started building task graph
+14:11:11.520583 [info ]: Finished building task graph [  0.00s]
+14:11:11.524151 [info ]: Cached model count updated: 3 models (accurate)
+14:12:50.797841 [info ]: Started loading project
+14:12:50.798591 [info ]: Loading profiles.yml
+14:12:50.802284 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:12:50.802522 [info ]: Finished loading project [  0.00s]
+14:12:50.802967 [info ]: Started parsing
+14:12:50.820603 [debug]: Finished parsing models\gold\customer_risk.sql [  0.00s]
+14:12:50.820851 [info ]: Finished parsing [  0.02s]
+14:12:50.821902 [info ]: Cached model count updated: 3 models (estimate)
+14:12:50.821917 [info ]: Cached model count updated: 3 models (accurate)
+14:12:50.821940 [info ]: Started scheduling
+14:12:50.821986 [info ]: Finished scheduling [  0.00s]
+14:12:50.821998 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.customer_risk"}
+14:12:50.822272 [info ]: Started deferring state
+14:12:50.822286 [info ]: Finished deferring state [  0.00s]
+14:12:50.912767 [info ]: Started building task graph
+14:12:50.912836 [info ]: Finished building task graph [  0.00s]
+14:12:50.912954 [info ]: Started rendering (1 nodes)
+14:12:50.912971 [info ]: Started model gold.customer_risk
+14:12:50.912984 [debug]: Started rendering model gold.customer_risk
+14:12:50.914743 [debug]: Compiled SQL for node model.banking_dbt.customer_risk at target\.lsp\compiled\models\gold\customer_risk.sql
+14:12:50.914794 [debug]: Finished rendering [  0.00s] model gold.customer_risk [success]
+14:12:50.914806 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:12:50.914820 [info ]: Started analyzing (1 nodes)
+14:12:50.914825 [debug]: Started analyzing model gold.customer_risk
+14:12:50.914864 [info ]:  Succeeded [  0.00s] model gold.customer_risk (table)
+14:12:50.914878 [debug]: Finished analyzing [  0.00s] model gold.customer_risk [success]
+14:12:50.914881 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:12:50.918727 [info ]: Cached model count updated: 3 models (accurate)
+14:12:51.331160 [info ]: Started loading project
+14:12:51.331955 [info ]: Loading profiles.yml
+14:12:51.335248 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:12:51.335271 [info ]: Finished loading project [  0.00s]
+14:12:51.335825 [info ]: Started parsing
+14:12:51.351297 [info ]: Finished parsing [  0.02s]
+14:12:51.352415 [info ]: Cached model count updated: 3 models (estimate)
+14:12:51.352433 [info ]: Cached model count updated: 3 models (accurate)
+14:12:51.352454 [info ]: Started scheduling
+14:12:51.352483 [info ]: Finished scheduling [  0.00s]
+14:12:51.352495 [debug]: Incremental compilation - 0 nodes selected: {}
+14:12:51.352506 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+14:12:51.352510 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+14:12:51.352773 [info ]: Started deferring state
+14:12:51.352787 [info ]: Finished deferring state [  0.00s]
+14:12:51.448459 [info ]: Started building task graph
+14:12:51.448507 [info ]: Finished building task graph [  0.00s]
+14:12:51.452320 [info ]: Cached model count updated: 3 models (accurate)
+14:13:15.111279 [info ]: Started loading project
+14:13:15.111963 [info ]: Loading profiles.yml
+14:13:15.116054 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:13:15.116077 [info ]: Finished loading project [  0.00s]
+14:13:15.116758 [info ]: Started parsing
+14:13:15.136632 [debug]: Finished parsing models\gold\customer_risk.sql [  0.00s]
+14:13:15.136898 [info ]: Finished parsing [  0.02s]
+14:13:15.137931 [info ]: Cached model count updated: 3 models (estimate)
+14:13:15.137946 [info ]: Cached model count updated: 3 models (accurate)
+14:13:15.137970 [info ]: Started scheduling
+14:13:15.138015 [info ]: Finished scheduling [  0.00s]
+14:13:15.138026 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.customer_risk"}
+14:13:15.138324 [info ]: Started deferring state
+14:13:15.138336 [info ]: Finished deferring state [  0.00s]
+14:13:15.237221 [info ]: Started building task graph
+14:13:15.237288 [info ]: Finished building task graph [  0.00s]
+14:13:15.237405 [info ]: Started rendering (1 nodes)
+14:13:15.237432 [info ]: Started model gold.customer_risk
+14:13:15.237450 [debug]: Started rendering model gold.customer_risk
+14:13:15.239430 [debug]: Compiled SQL for node model.banking_dbt.customer_risk at target\.lsp\compiled\models\gold\customer_risk.sql
+14:13:15.239503 [info ]: Started analyzing (1 nodes)
+14:13:15.239500 [debug]: Finished rendering [  0.00s] model gold.customer_risk [success]
+14:13:15.239516 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:13:15.239515 [debug]: Started analyzing model gold.customer_risk
+14:13:15.239555 [info ]:  Succeeded [  0.00s] model gold.customer_risk (table)
+14:13:15.239572 [debug]: Finished analyzing [  0.00s] model gold.customer_risk [success]
+14:13:15.239577 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:13:15.243331 [info ]: Cached model count updated: 3 models (accurate)
+14:13:15.631800 [info ]: Started loading project
+14:13:15.632481 [info ]: Loading profiles.yml
+14:13:15.636216 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:13:15.636244 [info ]: Finished loading project [  0.00s]
+14:13:15.636860 [info ]: Started parsing
+14:13:15.656440 [info ]: Finished parsing [  0.02s]
+14:13:15.657496 [info ]: Cached model count updated: 3 models (estimate)
+14:13:15.657514 [info ]: Cached model count updated: 3 models (accurate)
+14:13:15.657537 [info ]: Started scheduling
+14:13:15.657565 [info ]: Finished scheduling [  0.00s]
+14:13:15.657577 [debug]: Incremental compilation - 0 nodes selected: {}
+14:13:15.657591 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+14:13:15.657598 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+14:13:15.657920 [info ]: Started deferring state
+14:13:15.657940 [info ]: Finished deferring state [  0.00s]
+14:13:15.759713 [info ]: Started building task graph
+14:13:15.759759 [info ]: Finished building task graph [  0.00s]
+14:13:15.763826 [info ]: Cached model count updated: 3 models (accurate)
+14:14:12.624683 [info ]: Started loading project
+14:14:12.625461 [info ]: Loading profiles.yml
+14:14:12.629098 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:12.629129 [info ]: Finished loading project [  0.00s]
+14:14:12.629778 [info ]: Started parsing
+14:14:12.651809 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+14:14:12.652026 [info ]: Finished parsing [  0.02s]
+14:14:12.653122 [info ]: Cached model count updated: 3 models (estimate)
+14:14:12.653137 [info ]: Cached model count updated: 3 models (accurate)
+14:14:12.653163 [info ]: Started scheduling
+14:14:12.653211 [info ]: Finished scheduling [  0.00s]
+14:14:12.653226 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+14:14:12.653493 [info ]: Started deferring state
+14:14:12.653507 [info ]: Finished deferring state [  0.00s]
+14:14:12.756768 [info ]: Started building task graph
+14:14:12.756867 [info ]: Finished building task graph [  0.00s]
+14:14:12.757007 [info ]: Started rendering (1 nodes)
+14:14:12.757030 [info ]: Started model gold.daily_summary
+14:14:12.757046 [debug]: Started rendering model gold.daily_summary
+14:14:12.761861 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+14:14:12.761948 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+14:14:12.761972 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:12.762000 [info ]: Started analyzing (1 nodes)
+14:14:12.762016 [debug]: Started analyzing model gold.daily_summary
+14:14:12.762085 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+14:14:12.762112 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+14:14:12.762120 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:12.766603 [info ]: Cached model count updated: 3 models (accurate)
+14:14:13.167584 [info ]: Started loading project
+14:14:13.168239 [info ]: Loading profiles.yml
+14:14:13.171352 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:13.171475 [info ]: Finished loading project [  0.00s]
+14:14:13.171977 [info ]: Started parsing
+14:14:13.188978 [info ]: Finished parsing [  0.02s]
+14:14:13.190188 [info ]: Cached model count updated: 3 models (estimate)
+14:14:13.190206 [info ]: Cached model count updated: 3 models (accurate)
+14:14:13.190228 [info ]: Started scheduling
+14:14:13.190289 [info ]: Finished scheduling [  0.00s]
+14:14:13.190308 [debug]: Incremental compilation - 0 nodes selected: {}
+14:14:13.190322 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+14:14:13.190327 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+14:14:13.190605 [info ]: Started deferring state
+14:14:13.190616 [info ]: Finished deferring state [  0.00s]
+14:14:13.310374 [info ]: Started building task graph
+14:14:13.310429 [info ]: Finished building task graph [  0.00s]
+14:14:13.315185 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.218751 [info ]: Started loading project
+14:14:59.219456 [info ]: Loading profiles.yml
+14:14:59.222707 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:59.222753 [info ]: Finished loading project [  0.00s]
+14:14:59.223322 [info ]: Started parsing
+14:14:59.242431 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+14:14:59.242690 [info ]: Finished parsing [  0.02s]
+14:14:59.243814 [info ]: Cached model count updated: 3 models (estimate)
+14:14:59.243828 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.243856 [info ]: Started scheduling
+14:14:59.243918 [info ]: Finished scheduling [  0.00s]
+14:14:59.243930 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+14:14:59.244302 [info ]: Started deferring state
+14:14:59.244315 [info ]: Finished deferring state [  0.00s]
+14:14:59.346633 [info ]: Started building task graph
+14:14:59.346720 [info ]: Finished building task graph [  0.00s]
+14:14:59.346847 [info ]: Started rendering (1 nodes)
+14:14:59.346866 [info ]: Started model gold.daily_summary
+14:14:59.346880 [debug]: Started rendering model gold.daily_summary
+14:14:59.348501 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+14:14:59.348550 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+14:14:59.348561 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:59.348575 [info ]: Started analyzing (1 nodes)
+14:14:59.348582 [debug]: Started analyzing model gold.daily_summary
+14:14:59.348621 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+14:14:59.348639 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+14:14:59.348642 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:59.352359 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.407567 [info ]: Started loading project
+14:14:59.408291 [info ]: Loading profiles.yml
+14:14:59.411797 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:59.411830 [info ]: Finished loading project [  0.00s]
+14:14:59.412418 [info ]: Started parsing
+14:14:59.433132 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+14:14:59.433324 [info ]: Finished parsing [  0.02s]
+14:14:59.434429 [info ]: Cached model count updated: 3 models (estimate)
+14:14:59.434444 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.434465 [info ]: Started scheduling
+14:14:59.434511 [info ]: Finished scheduling [  0.00s]
+14:14:59.434523 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+14:14:59.434785 [info ]: Started deferring state
+14:14:59.434797 [info ]: Finished deferring state [  0.00s]
+14:14:59.529594 [info ]: Started building task graph
+14:14:59.529662 [info ]: Finished building task graph [  0.00s]
+14:14:59.533301 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.550157 [info ]: Started loading project
+14:14:59.550823 [info ]: Loading profiles.yml
+14:14:59.554238 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:59.554266 [info ]: Finished loading project [  0.00s]
+14:14:59.554945 [info ]: Started parsing
+14:14:59.571143 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+14:14:59.571392 [info ]: Finished parsing [  0.02s]
+14:14:59.572473 [info ]: Cached model count updated: 3 models (estimate)
+14:14:59.572488 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.572510 [info ]: Started scheduling
+14:14:59.572555 [info ]: Finished scheduling [  0.00s]
+14:14:59.572567 [debug]: Incremental compilation - 1 nodes selected: {"model.banking_dbt.daily_summary"}
+14:14:59.572817 [info ]: Started deferring state
+14:14:59.572829 [info ]: Finished deferring state [  0.00s]
+14:14:59.664418 [info ]: Started building task graph
+14:14:59.664480 [info ]: Finished building task graph [  0.00s]
+14:14:59.664592 [info ]: Started rendering (1 nodes)
+14:14:59.664610 [info ]: Started model gold.daily_summary
+14:14:59.664622 [debug]: Started rendering model gold.daily_summary
+14:14:59.666203 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+14:14:59.666258 [debug]: Finished rendering [  0.00s] model gold.daily_summary [success]
+14:14:59.666271 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:59.666286 [info ]: Started analyzing (1 nodes)
+14:14:59.666296 [debug]: Started analyzing model gold.daily_summary
+14:14:59.666345 [info ]:  Succeeded [  0.00s] model gold.daily_summary (table)
+14:14:59.666362 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+14:14:59.666369 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+14:14:59.670150 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.800929 [info ]: Started loading project
+14:14:59.801599 [info ]: Loading profiles.yml
+14:14:59.805156 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+14:14:59.805184 [info ]: Finished loading project [  0.00s]
+14:14:59.805851 [info ]: Started parsing
+14:14:59.823131 [info ]: Finished parsing [  0.02s]
+14:14:59.824220 [info ]: Cached model count updated: 3 models (estimate)
+14:14:59.824238 [info ]: Cached model count updated: 3 models (accurate)
+14:14:59.824261 [info ]: Started scheduling
+14:14:59.824289 [info ]: Finished scheduling [  0.00s]
+14:14:59.824302 [debug]: Incremental compilation - 0 nodes selected: {}
+14:14:59.824315 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+14:14:59.824322 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+14:14:59.824585 [info ]: Started deferring state
+14:14:59.824598 [info ]: Finished deferring state [  0.00s]
+14:14:59.924278 [info ]: Started building task graph
+14:14:59.924325 [info ]: Finished building task graph [  0.00s]
+14:14:59.928254 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-03-10T12:44:26.196258Z | 1224d3dc-4f11-48bd-9d70-f31f31c3a82f ====================
+12:44:26.196342 [info ]: Starting dbt LSP server
+12:44:26.196384 [info ]: Connecting to LSP client on port 8000
+12:44:26.198652 [info ]: Successfully connected to LSP client
+12:44:26.198671 [info ]: Creating LSP service...
+12:44:26.278365 [info ]: Creating LSP server...
+12:44:26.278398 [info ]: Starting LSP server...
+12:44:27.100779 [info ]: Started loading project
+12:44:27.142777 [info ]: Loading profiles.yml
+12:44:27.184222 [debug]:    Started loading packages
+12:44:27.208189 [debug]:     Loaded [  0.02s] packages
+12:44:27.236285 [info ]: Finished loading project [  0.14s]
+12:44:27.235806 [warn ]: dbt1007: `--compute inline` is not supported for adapter 'postgres'. Falling back to `--compute remote`.
+12:44:27.241178 [info ]: Started parsing
+12:44:27.336544 [debug]: Finished parsing models\gold\customer_risk.sql [  0.01s]
+12:44:27.337219 [debug]: Finished parsing models\gold\daily_summary.sql [  0.00s]
+12:44:27.359306 [debug]: Finished parsing models\silver\stg_transactions.sql [  0.02s]
+12:44:27.367465 [info ]: Finished parsing [  0.13s]
+12:44:27.371474 [info ]: Cached model count updated: 3 models (estimate)
+12:44:27.371505 [info ]: Cached model count updated: 3 models (accurate)
+12:44:27.373955 [info ]: Started scheduling
+12:44:27.377735 [info ]: Finished scheduling [  0.00s]
+12:44:27.378644 [info ]: Started scheduling
+12:44:27.378703 [info ]: Finished scheduling [  0.00s]
+12:44:27.384852 [info ]: Started deferring state
+12:44:27.385049 [info ]: Finished deferring state [  0.00s]
+12:44:27.549697 [info ]: Started building task graph
+12:44:27.554537 [info ]: Finished building task graph [  0.00s]
+12:44:27.562741 [info ]: Started rendering (3 nodes)
+12:44:27.563429 [info ]: Started model silver.stg_transactions
+12:44:27.564397 [debug]: Started rendering model silver.stg_transactions
+12:44:27.564746 [info ]: Started model gold.daily_summary
+12:44:27.564763 [debug]: Started rendering model gold.daily_summary
+12:44:27.564780 [info ]: Started model gold.customer_risk
+12:44:27.564789 [debug]: Started rendering model gold.customer_risk
+12:44:27.581900 [debug]: Compiled SQL for node model.banking_dbt.stg_transactions at target\.lsp\compiled\models\silver\stg_transactions.sql
+12:44:27.581901 [debug]: Compiled SQL for node model.banking_dbt.daily_summary at target\.lsp\compiled\models\gold\daily_summary.sql
+12:44:27.581900 [debug]: Compiled SQL for node model.banking_dbt.customer_risk at target\.lsp\compiled\models\gold\customer_risk.sql
+12:44:27.583776 [debug]: Finished rendering [  0.02s] model gold.customer_risk [success]
+12:44:27.584109 [info ]: Started analyzing (3 nodes)
+12:44:27.584128 [debug]: Started analyzing model gold.customer_risk
+12:44:27.584150 [debug]: Finished rendering [  0.02s] model silver.stg_transactions [success]
+12:44:27.584164 [debug]: Started analyzing model silver.stg_transactions
+12:44:27.584190 [debug]: Finished rendering [  0.02s] model gold.daily_summary [success]
+12:44:27.584198 [info ]: Finished rendering [  0.02s] (3 nodes, 0 skipped, 0 errors)
+12:44:27.584206 [debug]: Started analyzing model gold.daily_summary
+12:44:27.585804 [info ]:  Succeeded [  0.02s] model gold.daily_summary (table)
+12:44:27.585830 [debug]: Finished analyzing [  0.00s] model gold.daily_summary [success]
+12:44:27.586000 [info ]:  Succeeded [  0.02s] model gold.customer_risk (table)
+12:44:27.586014 [debug]: Finished analyzing [  0.00s] model gold.customer_risk [success]
+12:44:27.586025 [info ]:  Succeeded [  0.02s] model silver.stg_transactions (table)
+12:44:27.586036 [debug]: Finished analyzing [  0.00s] model silver.stg_transactions [success]
+12:44:27.586042 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+12:44:27.598359 [info ]: Cached model count updated: 3 models (accurate)
+12:44:27.917659 [info ]: Loading profiles.yml
