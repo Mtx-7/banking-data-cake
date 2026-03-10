@@ -1,4 +1,3 @@
-@"
 # 🎂 Banking Data Cake Pipeline
 
 End-to-end data engineering project built with **Apache Airflow**, **dbt**, and **Docker**.
