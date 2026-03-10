@@ -26,9 +26,4 @@ Open http://localhost:8080 → login: admin / admin123
 3. **run_dbt_gold** → Business metrics & customer risk scores
 
 ## 👨‍💻 Author
-Zakaria — Data Scientist learning Data Engineering
-"@ | Out-File -FilePath "README.md" -Encoding utf8
-
-git add README.md
-git commit -m "📝 Add professional README"
-git push
+Zakaria — Data Scientist
